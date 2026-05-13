@@ -1,2 +1,2 @@
 # Agenda
-Sistema de agenda de contatos em Python usando POO
+Sistema de agenda de contatos em Python usando POO.
