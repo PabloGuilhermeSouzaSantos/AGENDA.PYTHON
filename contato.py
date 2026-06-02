@@ -1,5 +1,5 @@
 from rich import print
-from rich.panel import Panel  
+from rich.panel import Panel
 from abc import ABC, abstractmethod
 import json
 
@@ -64,13 +64,13 @@ class Agenda:
             return
 
         for i, contato in enumerate(self.listaContatos, 1):
-                      print(f'-'*30)
-                      print(f'Agenda do {self.nomes_da_agenda}')
-                      print(f'\nContato:{i}')
-                      print(f'Nome: {contato.nome}'
+                 print(f'-'*30)
+                 print(f'Agenda do {self.nomes_da_agenda}')
+                 print(f'\nContato:{i}')
+                 print(f'Nome: {contato.nome}'
                    f'\ntelefone: {contato.telefone}'
                   f'\nemail: {contato.email}')
-                      print('-'*30)
+                 print('-'*30)
 
         print(f'VOCÊ TEM CERCA DE {len(self.listaContatos)}  CONTATOS:')
 
@@ -162,7 +162,7 @@ def main():
            contato=input('Digite o nome do contato: ')
            minha_agenda.buscarContato(contato)
        elif opcao == 5:
-            rich.print('Obrigado por usar o programa')
+            print('Obrigado por usar o programa')
             break
 
 if __name__ == "__main__":
